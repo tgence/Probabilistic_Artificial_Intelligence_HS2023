@@ -1,0 +1,8 @@
+.vscode
+.DS_Store
+__pycache__
+*.byte
+.python-version
+test*.py
+pyproject.toml
+poetry.lock
